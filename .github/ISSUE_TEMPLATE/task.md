@@ -2,7 +2,7 @@
 name: Task
 about: Create a project task
 title: "[TASK] "
-labels: task
+labels: type:task
 assignees: ''
 ---
 
