@@ -1,0 +1,12 @@
+project:
+  name: "Land Cover Classification"
+
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+
+outputs:
+  dir: "outputs"
+
+models:
+  dir: "models"
