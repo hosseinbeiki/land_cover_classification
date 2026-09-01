@@ -2,7 +2,7 @@
 name: Bug Report
 about: Report a problem or unexpected behavior
 title: "[BUG] "
-labels: type: bug
+labels: type:bug
 assignees: ''
 ---
 
