@@ -1,0 +1,34 @@
+T11 Prediction Log
+Model: experiments\T10_Model\XGBoost_model.joblib
+DEM: data\interim\features\DEM_elevation.tif
+Shape: (2908, 4697)
+Chunk rows: 256
+Features: ['B2', 'B3', 'B4', 'B8', 'B11', 'B12', 'NDVI', 'NDWI', 'NDBI', 'Water_Mask', 'BAEI', 'DBSI', 'BSI', 'MNDBaI', 'NDBI_NDVI_ratio', 'DEM_elevation', 'B5', 'B6', 'B7', 'B8A', 'EVI', 'MSAVI', 'NDRE', 'NDVI_std', 'B11_std', 'B8A_std', 'Slope', 'Topo_Tex_21']
+
+Chunk 1/12: rows 0-255 | valid 175940/1202432 (14.6%) | time 2.0s
+Chunk 2/12: rows 256-511 | valid 431475/1202432 (35.9%) | time 3.5s
+Chunk 3/12: rows 512-767 | valid 703875/1202432 (58.5%) | time 5.2s
+Chunk 4/12: rows 768-1023 | valid 1113594/1202432 (92.6%) | time 7.7s
+Chunk 5/12: rows 1024-1279 | valid 1055983/1202432 (87.8%) | time 7.4s
+Chunk 6/12: rows 1280-1535 | valid 753740/1202432 (62.7%) | time 5.7s
+Chunk 7/12: rows 1536-1791 | valid 663843/1202432 (55.2%) | time 4.8s
+Chunk 8/12: rows 1792-2047 | valid 604377/1202432 (50.3%) | time 4.8s
+Chunk 9/12: rows 2048-2303 | valid 462515/1202432 (38.5%) | time 3.6s
+Chunk 10/12: rows 2304-2559 | valid 241901/1202432 (20.1%) | time 2.2s
+Chunk 11/12: rows 2560-2815 | valid 88238/1202432 (7.3%) | time 1.3s
+Chunk 12/12: rows 2816-2907 | valid 7019/432124 (1.6%) | time 0.3s
+
+Total time: 48.5s (0.8 min)
+
+Class Statistics:
+Class           Pixels       Area (km2)   Pct       
+water           17,209       1.72         0.27      
+vegetation      1,110,798    111.08       17.62     
+built_up        4,734,530    473.45       75.12     
+bare_land       439,963      44.00        6.98      
+
+Confidence Statistics:
+  Mean:   87.50
+  Median: 95.00
+  p5:     54.00
+  p95:    99.00

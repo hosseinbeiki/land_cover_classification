@@ -1,0 +1,22 @@
+{
+    "model_selected": "XGBoost (seed 42)",
+    "feature_stack": "F28_Tex21 (28 features)",
+    "block_size_m": 2000,
+    "performance": {
+        "test_f1_macro": 0.803917126754587,
+        "test_accuracy": 0.8490931211169157,
+        "test_f1_std_across_seeds": 0.001469218649915435,
+        "bare_land_f1": 0.5210355819317387
+    },
+    "key_findings": [
+        "Extended hyperparameter search (Phase 1) did not improve baseline models.",
+        "SVM sample size increase (Phase 2) did not improve SVM performance; SVM is intrinsically limited for this dataset.",
+        "Feature ablation (Phase 3) identified Water/Urban indices as redundant.",
+        "Block size 2000m (Phase 4) is confirmed as the pre-registered operational choice; 1000-3000m range is robust.",
+        "Slope and Topographic Texture (Phase 5) improved Test F1 by +0.011 and bare_land F1 by +0.025.",
+        "Multi-scale texture (Phase 6) showed 21x21 window outperforms 9x9.",
+        "Full-stack comparison (Phase 6B) confirmed Water/Urban indices remain redundant even with new features.",
+        "Seed sensitivity (Phase 7) confirmed stability (Test F1 std = 0.0014)."
+    ],
+    "ready_for": "T11 - Full Study Area Prediction"
+}

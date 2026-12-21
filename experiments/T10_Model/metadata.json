@@ -1,0 +1,76 @@
+{
+    "project": "Tehran Land-Cover Classification",
+    "task": "T10 - Ablation Study and Sensitivity Analysis",
+    "phase": "Phase 8 - Final Model Selection",
+    "version": "v1.0",
+    "date": "2026-12-16",
+    "protocol_version": "T03 v1.2",
+    "feature_stack_version": "v3.0-final",
+    "model": {
+        "type": "XGBoost",
+        "task": "multiclass classification",
+        "n_classes": 4,
+        "classes": [
+            "water",
+            "vegetation",
+            "built_up",
+            "bare_land"
+        ],
+        "hyperparameters": {
+            "max_depth": 4,
+            "learning_rate": 0.1,
+            "n_estimators": 200,
+            "subsample": 0.8,
+            "colsample_bytree": 0.8,
+            "tree_method": "hist",
+            "eval_metric": "mlogloss",
+            "n_jobs": 1,
+            "random_state": 42
+        },
+        "n_features": 28
+    },
+    "training_data": {
+        "spatial_blocks": 152,
+        "development_samples_total": 4198853,
+        "training_samples_used": 100000,
+        "sampling_method": "per-class stratified with caps",
+        "sample_caps": {
+            "water": 5000,
+            "bare_land": 15000,
+            "vegetation": 30000,
+            "built_up": 50000
+        }
+    },
+    "spatial_cv": {
+        "strategy": "Nested StratifiedGroupKFold",
+        "outer_folds": 5,
+        "inner_folds": 5,
+        "block_size_m": 2000,
+        "group_variable": "spatial_block_id",
+        "test_blocks": 40,
+        "test_area_ratio": 0.198
+    },
+    "final_metrics": {
+        "cv_mean_f1_macro": 0.7512367839710259,
+        "test_f1_macro": 0.803917126754587,
+        "test_accuracy": 0.8490931211169157,
+        "bare_land_f1": 0.5210355819317387
+    },
+    "seed_sensitivity": {
+        "seeds_tested": [
+            42,
+            123,
+            2024
+        ],
+        "test_f1_mean": 0.804022458546572,
+        "test_f1_std": 0.001469218649915435,
+        "anova_p_value": 0.8996141271968221,
+        "verdict": "STABLE"
+    },
+    "reproducibility": {
+        "random_seed": 42,
+        "config_final": "configs/config_final.yaml",
+        "script": "src/models/t10_phase8_model_selection.py",
+        "model_source": "experiments/T10/phase7_seed_sensitivity/XGBoost_seed_42.joblib"
+    }
+}

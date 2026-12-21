@@ -1,0 +1,69 @@
+﻿# ==========================================
+# Python & IDE
+# ==========================================
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Archives
+# ==========================================
+*.rar
+*.zip
+
+# ==========================================
+# Large DATA
+# ==========================================
+data/raw/sentinel2/
+data/raw/osm/
+data/raw/dem/
+data/raw/worldcover/
+data/interim/
+
+# Large processed CSVs
+data/processed/class_table*.csv
+data/processed/slope_texture_features.csv
+data/processed/multi_scale_texture.csv
+
+# ==========================================
+# Heavy QGIS packages
+# ==========================================
+qgis/*.ppkx
+
+# ==========================================
+# External paper PDFs (possible copyright)
+# ==========================================
+docs/papers/
+
+# ==========================================
+# Heavy experiment artifacts
+# ==========================================
+experiments/T09/*.joblib
+experiments/T10/**/*.joblib
+experiments/**/*.tif
+experiments/**/*.pkl
+
+# Heavy raster maps
+results/maps/*.tif
+
+# ==========================================
+# Stale / log folders (safety net)
+# ==========================================
+_stale_pre_fix*/
+experiments/_stale*/
+*_run/
+*_rerun*/
+_diag_run/
+
+# Duplicate of docs (do not track)
+data/docs/
+
+# QGIS auxiliary files
+*.aux.xml

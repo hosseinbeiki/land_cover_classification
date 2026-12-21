@@ -1,0 +1,4 @@
+pixel_id,class_id,class_name,x,y,worldcover,audit_flag,audit_seed,stage0_sta,NDVI,NDWI,NDBI,Baseline_Subset_Size,NDVI_Reference,NDWI_Reference,NDBI_Reference,Spectral_Suspicion,OSM_Corroboration,Final_Status
+P_1217113,2,vegetation,51.24629167,35.76670833,2,1,42,Rejected,0.020487805,-0.101825843,0.153336369,50,0.187870211,-0.234297688,0.006985825,YES,Yes,Confirmed_True_Change
+P_1951604,2,vegetation,51.10579167,35.751625,2,1,42,Rejected,0.03670412,-0.117029863,0.114115976,50,0.187870211,-0.234297688,0.006985825,YES,Yes,Confirmed_True_Change
+P_6660403,3,built_up,51.41954167,35.643125,3,1,42,Rejected,0.010881801,-0.084541063,0.235758231,50,0.065643876,-0.110653716,0.074441256,YES,Yes,Confirmed_True_Change

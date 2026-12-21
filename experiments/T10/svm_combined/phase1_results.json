@@ -1,0 +1,72 @@
+{
+    "search_space_size": 8,
+    "cv_mean_f1_macro": 0.6285499474767957,
+    "cv_std_f1_macro": 0.06816690690757925,
+    "fold_details": [
+        {
+            "fold": 1,
+            "f1_macro": 0.6739807206265774,
+            "best_params": {
+                "svm__C": 10.0,
+                "svm__gamma": "auto"
+            },
+            "best_inner_score": 0.8765526653100768,
+            "n_train_used": 20000,
+            "n_val_used": 839049,
+            "time_sec": 347.5314531326294
+        },
+        {
+            "fold": 2,
+            "f1_macro": 0.6889896525619694,
+            "best_params": {
+                "svm__C": 10.0,
+                "svm__gamma": "scale"
+            },
+            "best_inner_score": 0.8584974527370207,
+            "n_train_used": 20000,
+            "n_val_used": 765815,
+            "time_sec": 327.108925819397
+        },
+        {
+            "fold": 3,
+            "f1_macro": 0.5339531939140658,
+            "best_params": {
+                "svm__C": 10.0,
+                "svm__gamma": "scale"
+            },
+            "best_inner_score": 0.8226589221467252,
+            "n_train_used": 20000,
+            "n_val_used": 965481,
+            "time_sec": 385.48334217071533
+        },
+        {
+            "fold": 4,
+            "f1_macro": 0.5577033133715578,
+            "best_params": {
+                "svm__C": 10.0,
+                "svm__gamma": "scale"
+            },
+            "best_inner_score": 0.8098272544578972,
+            "n_train_used": 20000,
+            "n_val_used": 736294,
+            "time_sec": 314.83047437667847
+        },
+        {
+            "fold": 5,
+            "f1_macro": 0.6881228569098078,
+            "best_params": {
+                "svm__C": 1.0,
+                "svm__gamma": "scale"
+            },
+            "best_inner_score": 0.8470202257180548,
+            "n_train_used": 19504,
+            "n_val_used": 892214,
+            "time_sec": 428.2401065826416
+        }
+    ],
+    "best_params": {
+        "svm__C": 10.0,
+        "svm__gamma": "scale"
+    },
+    "total_time_sec": 1806.967759847641
+}

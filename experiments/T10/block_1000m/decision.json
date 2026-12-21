@@ -1,0 +1,22 @@
+{
+    "block_size_1000": {
+        "test_f1": 0.7931743043586594,
+        "test_accuracy": 0.8442744705163799,
+        "bare_land_f1": 0.48323869199138436,
+        "cv_mean": 0.7762816448795888,
+        "cv_std": 0.013548992979800334,
+        "n_test_blocks": 145,
+        "n_dev_blocks": 558,
+        "test_ratio": 0.20110957004160787,
+        "seed_f1_mean": 0.7941417802847531,
+        "seed_f1_std": 0.0008363038124888572
+    },
+    "block_size_2000": {
+        "cv_mean_f1_macro": 0.7512367839710259,
+        "test_f1_macro": 0.803917126754587,
+        "test_accuracy": 0.8490931211169157,
+        "bare_land_f1": 0.5210355819317387
+    },
+    "winner": "2000m",
+    "rationale": "2000 m is better by 0.0107 (> 0.005). Retain 2000 m."
+}

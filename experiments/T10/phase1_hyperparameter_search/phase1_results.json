@@ -1,0 +1,189 @@
+{
+    "RandomForest": {
+        "search_space_size": 24,
+        "total_fits": 600,
+        "total_time_sec": 11133.375897884369,
+        "cv_mean_f1_macro": 0.7144742398290547,
+        "cv_std_f1_macro": 0.0520988101794578,
+        "fold_details": [
+            {
+                "fold": 1,
+                "f1_macro": 0.7159795901731526,
+                "best_params": {
+                    "max_depth": 20,
+                    "min_samples_leaf": 2,
+                    "min_samples_split": 5,
+                    "n_estimators": 500
+                },
+                "best_inner_score": 0.8701417844349398,
+                "n_train_used": 96347,
+                "n_val_used": 839049,
+                "time_sec": 2195.7904739379883
+            },
+            {
+                "fold": 2,
+                "f1_macro": 0.7822871215955874,
+                "best_params": {
+                    "max_depth": 20,
+                    "min_samples_leaf": 2,
+                    "min_samples_split": 2,
+                    "n_estimators": 500
+                },
+                "best_inner_score": 0.8576285605340861,
+                "n_train_used": 96083,
+                "n_val_used": 765815,
+                "time_sec": 2229.502970457077
+            },
+            {
+                "fold": 3,
+                "f1_macro": 0.6577640789043262,
+                "best_params": {
+                    "max_depth": 20,
+                    "min_samples_leaf": 2,
+                    "min_samples_split": 5,
+                    "n_estimators": 200
+                },
+                "best_inner_score": 0.8591377963821568,
+                "n_train_used": 96398,
+                "n_val_used": 965481,
+                "time_sec": 2292.6566541194916
+            },
+            {
+                "fold": 4,
+                "f1_macro": 0.6549017660394914,
+                "best_params": {
+                    "max_depth": 20,
+                    "min_samples_leaf": 2,
+                    "min_samples_split": 5,
+                    "n_estimators": 500
+                },
+                "best_inner_score": 0.8572773122886528,
+                "n_train_used": 96396,
+                "n_val_used": 736294,
+                "time_sec": 2203.730231285095
+            },
+            {
+                "fold": 5,
+                "f1_macro": 0.7614386424327165,
+                "best_params": {
+                    "max_depth": 20,
+                    "min_samples_leaf": 2,
+                    "min_samples_split": 2,
+                    "n_estimators": 200
+                },
+                "best_inner_score": 0.8012740231602475,
+                "n_train_used": 95504,
+                "n_val_used": 892214,
+                "time_sec": 2166.000429391861
+            }
+        ],
+        "final_params": {
+            "max_depth": 20,
+            "min_samples_leaf": 2,
+            "min_samples_split": 2,
+            "n_estimators": 500
+        },
+        "test_metrics": {
+            "test_accuracy": 0.8098926235353353,
+            "test_f1_macro": 0.7797426628631636,
+            "test_precision_macro": 0.7825138098089974,
+            "test_recall_macro": 0.819017971910701
+        }
+    },
+    "XGBoost": {
+        "search_space_size": 12,
+        "total_fits": 300,
+        "total_time_sec": 2860.0204977989197,
+        "cv_mean_f1_macro": 0.7475466436718838,
+        "cv_std_f1_macro": 0.02628454750805037,
+        "fold_details": [
+            {
+                "fold": 1,
+                "f1_macro": 0.7396053282506817,
+                "best_params": {
+                    "colsample_bytree": 0.8,
+                    "learning_rate": 0.05,
+                    "max_depth": 6,
+                    "subsample": 0.8
+                },
+                "best_inner_score": 0.8714468316146873,
+                "n_train_used": 96347,
+                "n_val_used": 839049,
+                "time_sec": 562.8523621559143
+            },
+            {
+                "fold": 2,
+                "f1_macro": 0.7883068437597999,
+                "best_params": {
+                    "colsample_bytree": 0.8,
+                    "learning_rate": 0.1,
+                    "max_depth": 4,
+                    "subsample": 0.8
+                },
+                "best_inner_score": 0.8665508020227195,
+                "n_train_used": 96083,
+                "n_val_used": 765815,
+                "time_sec": 535.906792640686
+            },
+            {
+                "fold": 3,
+                "f1_macro": 0.7111473773406196,
+                "best_params": {
+                    "colsample_bytree": 0.8,
+                    "learning_rate": 0.05,
+                    "max_depth": 6,
+                    "subsample": 0.8
+                },
+                "best_inner_score": 0.8677905481509371,
+                "n_train_used": 96398,
+                "n_val_used": 965481,
+                "time_sec": 574.1636345386505
+            },
+            {
+                "fold": 4,
+                "f1_macro": 0.7352192456377382,
+                "best_params": {
+                    "colsample_bytree": 0.8,
+                    "learning_rate": 0.05,
+                    "max_depth": 8,
+                    "subsample": 0.8
+                },
+                "best_inner_score": 0.861615545930986,
+                "n_train_used": 96396,
+                "n_val_used": 736294,
+                "time_sec": 574.7935707569122
+            },
+            {
+                "fold": 5,
+                "f1_macro": 0.76345442337058,
+                "best_params": {
+                    "colsample_bytree": 0.8,
+                    "learning_rate": 0.2,
+                    "max_depth": 4,
+                    "subsample": 0.8
+                },
+                "best_inner_score": 0.8197424990491289,
+                "n_train_used": 95504,
+                "n_val_used": 892214,
+                "time_sec": 536.567085981369
+            }
+        ],
+        "final_params": {
+            "colsample_bytree": 0.8,
+            "learning_rate": 0.1,
+            "max_depth": 4,
+            "subsample": 0.8
+        },
+        "final_fit_info": {
+            "used_early_stopping": true,
+            "best_iteration": 1032,
+            "time_sec": 45.72033619880676
+        },
+        "test_metrics": {
+            "test_accuracy": 0.8329798165054008,
+            "test_f1_macro": 0.7886387274618925,
+            "test_precision_macro": 0.7887385240074176,
+            "test_recall_macro": 0.8054399574952458
+        }
+    }
+}

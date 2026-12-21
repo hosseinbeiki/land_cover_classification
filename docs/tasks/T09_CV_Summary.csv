@@ -1,0 +1,4 @@
+model,cv_mean_f1,cv_std_f1,test_macro_f1,test_accuracy
+RandomForest,0.7297,0.0402,0.7817,0.8137
+SVM,0.6259,0.0698,0.7463,0.7438
+XGBoost,0.7418,0.0220,0.7919,0.8352

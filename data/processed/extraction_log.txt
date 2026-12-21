@@ -1,0 +1,62 @@
+======================================================================
+T07 - SAMPLE EXTRACTION
+======================================================================
+Input:  E:\Hossein\WGS\WGS04\data\interim\valid_reference_pixels.csv
+Output: E:\Hossein\WGS\WGS04\data\processed\class_table.csv
+Chunk:  100,000
+Seed:   42
+
+[1/5] Loading input pixels...
+      Total: 7,550,040 rows
+      Columns: ['pixel_id', 'class_id', 'class_name', 'x', 'y', 'worldcover_value']
+
+[2/5] Reprojecting coordinates...
+      Detected EPSG:4326 (lon/lat) — reprojecting to EPSG:32639
+      ✅ New x range: [508081, 554805]
+      ✅ New y range: [3936177, 3964984]
+
+[3/5] Opening Feature Stack rasters...
+      ✅ B2.tif (float32)
+      ✅ B3.tif (float32)
+      ✅ B4.tif (float32)
+      ✅ B8.tif (float32)
+      ✅ B11.tif (float32)
+      ✅ B12.tif (float32)
+      ✅ NDVI.tif (float32)
+      ✅ NDWI.tif (float32)
+      ✅ NDBI.tif (float32)
+      ✅ Water_Mask.tif (uint8)
+
+[4/5] Extracting 10 features in chunks of 100,000...
+
+[5/5] Building final dataset...
+
+======================================================================
+📊 EXTRACTION SUMMARY
+======================================================================
+  Total rows:      7,550,040
+  Total columns:   16
+  Column order:    ['pixel_id', 'class_id', 'class_name', 'x', 'y', 'worldcover_value', 'B2', 'B3', 'B4', 'B8', 'B11', 'B12', 'NDVI', 'NDWI', 'NDBI', 'Water_Mask']
+
+  NaN per feature:
+    B2          :        4 (0.0001%)
+    B3          :        4 (0.0001%)
+    B4          :        4 (0.0001%)
+    B8          :        4 (0.0001%)
+    B11         :        4 (0.0001%)
+    B12         :        4 (0.0001%)
+    NDVI        :        4 (0.0001%)
+    NDWI        :        4 (0.0001%)
+    NDBI        :        4 (0.0001%)
+    Water_Mask  :        4 (0.0001%)
+
+  Class distribution:
+    built_up    :  6,260,220 (82.92%)
+    vegetation  :  1,062,080 (14.07%)
+    bare_land   :    206,504 (2.74%)
+    water       :     21,236 (0.28%)
+
+  Water_Mask distribution:
+    0.0: 7,529,730
+    1.0: 20,306
+    nan: 4

@@ -1,0 +1,7 @@
+file_name,source_url,product_version,acquisition_date,download_date,crs,native_resolution,license,preprocessing_notes
+Copernicus_DSM_10_N35_00_E051_00_DEM.tif,https://browser.dataspace.copernicus.eu/,GLO-30 (2024_1),6/17/2011,9/13/2026,EPSG:4326,30m,Free for CCM users,None (raw)
+ESA_WorldCover_10m_2021_v200_N33E048_Map.tif,https://viewer.esa-worldcover.org/worldcover/,v200 (2021),1/1/2021,9/12/2026,EPSG:4326,10m,CC BY 4.0,None (raw)
+ESA_WorldCover_10m_2021_v200_N33E051_Map.tif,https://viewer.esa-worldcover.org/worldcover/,v200 (2021),1/1/2021,9/12/2026,EPSG:4326,10m,CC BY 4.0,None (raw)
+iran-latest-free.gpkg,http://download.geofabrik.de/asia/iran.html,latest,9/11/2026,9/12/2026,EPSG:4326,N/A,ODbL 1.0,None
+S2A_MSIL2A_20250702T072321_N0511_R006_T39SWV_20250702T104818.SAFE,https://browser.dataspace.copernicus.eu/,N0511,2025-07-02 07:23:21 UTC,9/12/2026,EPSG:32639,"10m, 20m, 60m",Free and Open,Cloud masked with SCL
+tehran_boundary.gpkg,https://overpass-turbo.eu/,OSM as of 2026-08-31,8/31/2026,9/12/2026,EPSG:32639,Vector polygon,ODbL (OSM),Reprojected from EPSG:4326; OSM boundary extract via Overpass Turbo

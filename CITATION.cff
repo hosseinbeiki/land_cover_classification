@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the following manuscript."
+authors:
+  - family-names: "Azimi"
+    given-names: "Soheil"
+  - family-names: "Khodadoust"
+    given-names: "Reza"
+  - family-names: "Sepahvand"
+    given-names: "Parsa"
+  - family-names: "Ghabakhloo"
+    given-names: "Ali"
+  - family-names: "Esfandiari"
+    given-names: "Arash"
+  - family-names: "Panahi"
+    given-names: "Mohammad Mehdi"
+  - family-names: "Khodashenas"
+    given-names: "Reihaneh"
+title: "Terrain texture and spatial validation of Sentinel-2 land cover classification in Tehran"
+year: 2026
+type: software
+license: MIT

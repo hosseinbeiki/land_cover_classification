@@ -1,0 +1,135 @@
+{
+    "version": "v3.0-final",
+    "total_features": 28,
+    "features": [
+        "B2",
+        "B3",
+        "B4",
+        "B8",
+        "B11",
+        "B12",
+        "NDVI",
+        "NDWI",
+        "NDBI",
+        "Water_Mask",
+        "BAEI",
+        "DBSI",
+        "BSI",
+        "MNDBaI",
+        "NDBI_NDVI_ratio",
+        "DEM_elevation",
+        "B5",
+        "B6",
+        "B7",
+        "B8A",
+        "EVI",
+        "MSAVI",
+        "NDRE",
+        "NDVI_std",
+        "B11_std",
+        "B8A_std",
+        "Slope",
+        "Topo_Tex_21"
+    ],
+    "groups": {
+        "G1_base_bands": {
+            "features": [
+                "B2",
+                "B3",
+                "B4",
+                "B8",
+                "B11",
+                "B12"
+            ],
+            "count": 6,
+            "source": "Sentinel-2 Level-2A"
+        },
+        "G2_base_indices": {
+            "features": [
+                "NDVI",
+                "NDWI",
+                "NDBI"
+            ],
+            "count": 3,
+            "source": "Derived from Sentinel-2"
+        },
+        "G3_water_mask": {
+            "features": [
+                "Water_Mask"
+            ],
+            "count": 1,
+            "source": "Derived from NDWI and B11/B2 thresholds"
+        },
+        "G4_specialized_indices": {
+            "features": [
+                "BAEI",
+                "DBSI",
+                "BSI",
+                "MNDBaI",
+                "NDBI_NDVI_ratio"
+            ],
+            "count": 5,
+            "source": "Derived from Sentinel-2"
+        },
+        "G5_dem": {
+            "features": [
+                "DEM_elevation"
+            ],
+            "count": 1,
+            "source": "Copernicus DEM GLO-30 resampled to 10m"
+        },
+        "G6_red_edge": {
+            "features": [
+                "B5",
+                "B6",
+                "B7",
+                "B8A"
+            ],
+            "count": 4,
+            "source": "Sentinel-2 Red Edge bands"
+        },
+        "G7_advanced_veg": {
+            "features": [
+                "EVI",
+                "MSAVI",
+                "NDRE"
+            ],
+            "count": 3,
+            "source": "Derived from Sentinel-2"
+        },
+        "G9_veg_texture": {
+            "features": [
+                "NDVI_std",
+                "B11_std",
+                "B8A_std"
+            ],
+            "count": 3,
+            "source": "5x5 local standard deviation"
+        },
+        "G10_slope": {
+            "features": [
+                "Slope"
+            ],
+            "count": 1,
+            "source": "Derived from DEM (Phase 5)"
+        },
+        "G11_topo_texture": {
+            "features": [
+                "Topo_Tex_21"
+            ],
+            "count": 1,
+            "source": "21x21 local std of DEM (Phase 6)"
+        }
+    },
+    "removed_from_t03_v1_2": [
+        "MNDWI",
+        "AWEI",
+        "IBI"
+    ],
+    "removal_rationale": "Phase 3 + Phase 6B: Water/Urban indices (MNDWI, AWEI, IBI) confirmed redundant with base NDWI.",
+    "added_from_t03_v1_2_candidates": [
+        "Slope",
+        "Topo_Tex_21"
+    ],
+    "addition_rationale": "Phase 5/6: Slope and Topographic Texture (21x21 window) improved CV F1 and bare_land F1; see phase5_results.json and phase6_results.json for the current figures. Note: the adoption departed from the pre-registered rule (see docs/LEAKAGE_AUDIT.md)."
+}

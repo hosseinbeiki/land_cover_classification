@@ -1,0 +1,61 @@
+{
+    "reference_set": "A_Full",
+    "reference_cv_f1": 0.7322140952043256,
+    "reference_test_f1": 0.7902068270877767,
+    "results_by_set": {
+        "A_Full": {
+            "n_features": 29,
+            "cv_mean_f1_macro": 0.7322140952043256,
+            "cv_std_f1_macro": 0.03214907715908311,
+            "cv_delta_vs_full": 0.0,
+            "test_f1_macro": 0.7902068270877767,
+            "test_delta_vs_full": 0.0,
+            "bare_land_f1": 0.48984192258356596
+        },
+        "B_No_DEM": {
+            "n_features": 28,
+            "cv_mean_f1_macro": 0.7237202967684716,
+            "cv_std_f1_macro": 0.04925882330673526,
+            "cv_delta_vs_full": -0.008493798435853961,
+            "test_f1_macro": 0.7730352557642872,
+            "test_delta_vs_full": -0.017171571323489454,
+            "bare_land_f1": 0.4658787422719962
+        },
+        "C_No_Texture": {
+            "n_features": 26,
+            "cv_mean_f1_macro": 0.7107189042217911,
+            "cv_std_f1_macro": 0.033175481411032826,
+            "cv_delta_vs_full": -0.021495190982534496,
+            "test_f1_macro": 0.7348646402927516,
+            "test_delta_vs_full": -0.05534218679502512,
+            "bare_land_f1": 0.33687840973223804
+        },
+        "D_No_RedEdge": {
+            "n_features": 25,
+            "cv_mean_f1_macro": 0.7335947128412336,
+            "cv_std_f1_macro": 0.03498775638642836,
+            "cv_delta_vs_full": 0.0013806176369079992,
+            "test_f1_macro": 0.788105864062401,
+            "test_delta_vs_full": -0.0021009630253756573,
+            "bare_land_f1": 0.4807945830754183
+        },
+        "E_No_WaterUrban": {
+            "n_features": 26,
+            "cv_mean_f1_macro": 0.734560130303704,
+            "cv_std_f1_macro": 0.03492803290374889,
+            "cv_delta_vs_full": 0.002346035099378474,
+            "test_f1_macro": 0.7888090917054339,
+            "test_delta_vs_full": -0.0013977353823427796,
+            "bare_land_f1": 0.4838237808469006
+        },
+        "F_Top10": {
+            "n_features": 10,
+            "cv_mean_f1_macro": 0.7113530980879004,
+            "cv_std_f1_macro": 0.05171737157714471,
+            "cv_delta_vs_full": -0.020860997116425195,
+            "test_f1_macro": 0.767000109762391,
+            "test_delta_vs_full": -0.023206717325385706,
+            "bare_land_f1": 0.4673802658206267
+        }
+    }
+}

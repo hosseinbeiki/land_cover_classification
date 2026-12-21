@@ -1,0 +1,878 @@
+{
+    "A_Full": {
+        "n_features": 29,
+        "features": [
+            "B2",
+            "B3",
+            "B4",
+            "B8",
+            "B11",
+            "B12",
+            "NDVI",
+            "NDWI",
+            "NDBI",
+            "Water_Mask",
+            "BAEI",
+            "DBSI",
+            "BSI",
+            "MNDBaI",
+            "NDBI_NDVI_ratio",
+            "DEM_elevation",
+            "B5",
+            "B6",
+            "B7",
+            "B8A",
+            "EVI",
+            "MSAVI",
+            "NDRE",
+            "MNDWI",
+            "AWEI",
+            "IBI",
+            "NDVI_std",
+            "B11_std",
+            "B8A_std"
+        ],
+        "cv_mean_f1_macro": 0.7322140952043256,
+        "cv_std_f1_macro": 0.03214907715908311,
+        "fold_details": [
+            {
+                "fold": 1,
+                "f1_macro": 0.7318011070808677,
+                "n_train_used": 96288,
+                "n_val_used": 839049,
+                "time_sec": 17.836835145950317
+            },
+            {
+                "fold": 2,
+                "f1_macro": 0.7757781594759696,
+                "n_train_used": 95607,
+                "n_val_used": 765815,
+                "time_sec": 15.716984987258911
+            },
+            {
+                "fold": 3,
+                "f1_macro": 0.6834647447310921,
+                "n_train_used": 96376,
+                "n_val_used": 965481,
+                "time_sec": 17.06788158416748
+            },
+            {
+                "fold": 4,
+                "f1_macro": 0.7140651054031091,
+                "n_train_used": 96035,
+                "n_val_used": 736294,
+                "time_sec": 15.753140687942505
+            },
+            {
+                "fold": 5,
+                "f1_macro": 0.7559613593305894,
+                "n_train_used": 95503,
+                "n_val_used": 892214,
+                "time_sec": 16.665070295333862
+            }
+        ],
+        "test_metrics": {
+            "test_accuracy": 0.8328055262540355,
+            "test_f1_macro": 0.7902068270877767,
+            "test_precision_macro": 0.7935536611741241,
+            "test_recall_macro": 0.8074344343525365
+        },
+        "per_class_f1": {
+            "water": 0.9939826534423373,
+            "vegetation": 0.7651909026362199,
+            "built_up": 0.9118118296889833,
+            "bare_land": 0.48984192258356596
+        },
+        "classification_report": {
+            "water": {
+                "precision": 0.993529118964659,
+                "recall": 0.9944366021755376,
+                "f1-score": 0.9939826534423373,
+                "support": 12043.0
+            },
+            "vegetation": {
+                "precision": 0.8661688833579633,
+                "recall": 0.6852987631022953,
+                "f1-score": 0.7651909026362199,
+                "support": 195004.0
+            },
+            "built_up": {
+                "precision": 0.920188408821617,
+                "recall": 0.9035863806955979,
+                "f1-score": 0.9118118296889833,
+                "support": 590456.0
+            },
+            "bare_land": {
+                "precision": 0.39432823355225693,
+                "recall": 0.6464159914367151,
+                "f1-score": 0.48984192258356596,
+                "support": 80343.0
+            },
+            "accuracy": 0.8328055262540355,
+            "macro avg": {
+                "precision": 0.7935536611741241,
+                "recall": 0.8074344343525365,
+                "f1-score": 0.7902068270877767,
+                "support": 877846.0
+            },
+            "weighted avg": {
+                "precision": 0.8610664609709372,
+                "recall": 0.8328055262540355,
+                "f1-score": 0.8417489573000838,
+                "support": 877846.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                11976,
+                0,
+                63,
+                4
+            ],
+            [
+                26,
+                133636,
+                22874,
+                38468
+            ],
+            [
+                45,
+                15585,
+                533528,
+                41298
+            ],
+            [
+                7,
+                5063,
+                23338,
+                51935
+            ]
+        ],
+        "total_time_sec": 98.7126727104187
+    },
+    "B_No_DEM": {
+        "n_features": 28,
+        "features": [
+            "B2",
+            "B3",
+            "B4",
+            "B8",
+            "B11",
+            "B12",
+            "NDVI",
+            "NDWI",
+            "NDBI",
+            "Water_Mask",
+            "BAEI",
+            "DBSI",
+            "BSI",
+            "MNDBaI",
+            "NDBI_NDVI_ratio",
+            "B5",
+            "B6",
+            "B7",
+            "B8A",
+            "EVI",
+            "MSAVI",
+            "NDRE",
+            "MNDWI",
+            "AWEI",
+            "IBI",
+            "NDVI_std",
+            "B11_std",
+            "B8A_std"
+        ],
+        "cv_mean_f1_macro": 0.7237202967684716,
+        "cv_std_f1_macro": 0.04925882330673526,
+        "fold_details": [
+            {
+                "fold": 1,
+                "f1_macro": 0.7210168292936538,
+                "n_train_used": 96288,
+                "n_val_used": 839049,
+                "time_sec": 16.253556489944458
+            },
+            {
+                "fold": 2,
+                "f1_macro": 0.7906977080539627,
+                "n_train_used": 95607,
+                "n_val_used": 765815,
+                "time_sec": 15.394097805023193
+            },
+            {
+                "fold": 3,
+                "f1_macro": 0.6757554165519477,
+                "n_train_used": 96376,
+                "n_val_used": 965481,
+                "time_sec": 16.855006456375122
+            },
+            {
+                "fold": 4,
+                "f1_macro": 0.6645498189491817,
+                "n_train_used": 96035,
+                "n_val_used": 736294,
+                "time_sec": 15.509055137634277
+            },
+            {
+                "fold": 5,
+                "f1_macro": 0.7665817109936117,
+                "n_train_used": 95503,
+                "n_val_used": 892214,
+                "time_sec": 16.33676266670227
+            }
+        ],
+        "test_metrics": {
+            "test_accuracy": 0.7975054850167341,
+            "test_f1_macro": 0.7730352557642872,
+            "test_precision_macro": 0.7775388264738208,
+            "test_recall_macro": 0.8214101561615386
+        },
+        "per_class_f1": {
+            "water": 0.9903049386808087,
+            "vegetation": 0.7450448267506663,
+            "built_up": 0.8909125153536775,
+            "bare_land": 0.4658787422719962
+        },
+        "classification_report": {
+            "water": {
+                "precision": 0.9882576697262879,
+                "recall": 0.9923607074649173,
+                "f1-score": 0.9903049386808087,
+                "support": 12043.0
+            },
+            "vegetation": {
+                "precision": 0.8388096873375227,
+                "recall": 0.6701349715903263,
+                "f1-score": 0.7450448267506663,
+                "support": 195004.0
+            },
+            "built_up": {
+                "precision": 0.9520350992752493,
+                "recall": 0.8371648353137237,
+                "f1-score": 0.8909125153536775,
+                "support": 590456.0
+            },
+            "bare_land": {
+                "precision": 0.3310528495562231,
+                "recall": 0.7859801102771866,
+                "f1-score": 0.4658787422719962,
+                "support": 80343.0
+            },
+            "accuracy": 0.7975054850167341,
+            "macro avg": {
+                "precision": 0.7775388264738208,
+                "recall": 0.8214101561615386,
+                "f1-score": 0.7730352557642872,
+                "support": 877846.0
+            },
+            "weighted avg": {
+                "precision": 0.8705461402747661,
+                "recall": 0.7975054850167341,
+                "f1-score": 0.8209728126895263,
+                "support": 877846.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                11951,
+                0,
+                49,
+                43
+            ],
+            [
+                29,
+                130679,
+                10937,
+                53359
+            ],
+            [
+                108,
+                21840,
+                494309,
+                74199
+            ],
+            [
+                5,
+                3272,
+                13918,
+                63148
+            ]
+        ],
+        "total_time_sec": 96.00368785858154
+    },
+    "C_No_Texture": {
+        "n_features": 26,
+        "features": [
+            "B2",
+            "B3",
+            "B4",
+            "B8",
+            "B11",
+            "B12",
+            "NDVI",
+            "NDWI",
+            "NDBI",
+            "Water_Mask",
+            "BAEI",
+            "DBSI",
+            "BSI",
+            "MNDBaI",
+            "NDBI_NDVI_ratio",
+            "DEM_elevation",
+            "B5",
+            "B6",
+            "B7",
+            "B8A",
+            "EVI",
+            "MSAVI",
+            "NDRE",
+            "MNDWI",
+            "AWEI",
+            "IBI"
+        ],
+        "cv_mean_f1_macro": 0.7107189042217911,
+        "cv_std_f1_macro": 0.033175481411032826,
+        "fold_details": [
+            {
+                "fold": 1,
+                "f1_macro": 0.7027437569253607,
+                "n_train_used": 96288,
+                "n_val_used": 839049,
+                "time_sec": 15.538382768630981
+            },
+            {
+                "fold": 2,
+                "f1_macro": 0.7358204694511556,
+                "n_train_used": 95607,
+                "n_val_used": 765815,
+                "time_sec": 15.090638399124146
+            },
+            {
+                "fold": 3,
+                "f1_macro": 0.6606546113854554,
+                "n_train_used": 96376,
+                "n_val_used": 965481,
+                "time_sec": 16.529147624969482
+            },
+            {
+                "fold": 4,
+                "f1_macro": 0.6975189517033002,
+                "n_train_used": 96035,
+                "n_val_used": 736294,
+                "time_sec": 15.13822627067566
+            },
+            {
+                "fold": 5,
+                "f1_macro": 0.7568567316436836,
+                "n_train_used": 95503,
+                "n_val_used": 892214,
+                "time_sec": 15.940735101699829
+            }
+        ],
+        "test_metrics": {
+            "test_accuracy": 0.8049737653301376,
+            "test_f1_macro": 0.7348646402927516,
+            "test_precision_macro": 0.7581697482375744,
+            "test_recall_macro": 0.720526182803313
+        },
+        "per_class_f1": {
+            "water": 0.9924475060170969,
+            "vegetation": 0.7266881028938906,
+            "built_up": 0.8834445425277807,
+            "bare_land": 0.33687840973223804
+        },
+        "classification_report": {
+            "water": {
+                "precision": 0.9919535462463708,
+                "recall": 0.9929419579838911,
+                "f1-score": 0.9924475060170969,
+                "support": 12043.0
+            },
+            "vegetation": {
+                "precision": 0.8533137862358929,
+                "recall": 0.632787019753441,
+                "f1-score": 0.7266881028938906,
+                "support": 195004.0
+            },
+            "built_up": {
+                "precision": 0.8479447275627048,
+                "recall": 0.9220466893384096,
+                "f1-score": 0.8834445425277807,
+                "support": 590456.0
+            },
+            "bare_land": {
+                "precision": 0.3394669329053294,
+                "recall": 0.3343290641375104,
+                "f1-score": 0.33687840973223804,
+                "support": 80343.0
+            },
+            "accuracy": 0.8049737653301376,
+            "macro avg": {
+                "precision": 0.7581697482375744,
+                "recall": 0.720526182803313,
+                "f1-score": 0.7348646402927516,
+                "support": 877846.0
+            },
+            "weighted avg": {
+                "precision": 0.8045756795346409,
+                "recall": 0.8049737653301376,
+                "f1-score": 0.8000948742804374,
+                "support": 877846.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                11958,
+                0,
+                84,
+                1
+            ],
+            [
+                23,
+                123396,
+                47464,
+                24121
+            ],
+            [
+                70,
+                17814,
+                544428,
+                28144
+            ],
+            [
+                4,
+                3398,
+                50080,
+                26861
+            ]
+        ],
+        "total_time_sec": 93.27051043510437
+    },
+    "D_No_RedEdge": {
+        "n_features": 25,
+        "features": [
+            "B2",
+            "B3",
+            "B4",
+            "B8",
+            "B11",
+            "B12",
+            "NDVI",
+            "NDWI",
+            "NDBI",
+            "Water_Mask",
+            "BAEI",
+            "DBSI",
+            "BSI",
+            "MNDBaI",
+            "NDBI_NDVI_ratio",
+            "DEM_elevation",
+            "EVI",
+            "MSAVI",
+            "NDRE",
+            "MNDWI",
+            "AWEI",
+            "IBI",
+            "NDVI_std",
+            "B11_std",
+            "B8A_std"
+        ],
+        "cv_mean_f1_macro": 0.7335947128412336,
+        "cv_std_f1_macro": 0.03498775638642836,
+        "fold_details": [
+            {
+                "fold": 1,
+                "f1_macro": 0.7258851657620216,
+                "n_train_used": 96288,
+                "n_val_used": 839049,
+                "time_sec": 15.369199752807617
+            },
+            {
+                "fold": 2,
+                "f1_macro": 0.7738646809894637,
+                "n_train_used": 95607,
+                "n_val_used": 765815,
+                "time_sec": 14.756774425506592
+            },
+            {
+                "fold": 3,
+                "f1_macro": 0.6964338914437634,
+                "n_train_used": 96376,
+                "n_val_used": 965481,
+                "time_sec": 16.339075803756714
+            },
+            {
+                "fold": 4,
+                "f1_macro": 0.6968558329354286,
+                "n_train_used": 96035,
+                "n_val_used": 736294,
+                "time_sec": 14.871083974838257
+            },
+            {
+                "fold": 5,
+                "f1_macro": 0.7749339930754903,
+                "n_train_used": 95503,
+                "n_val_used": 892214,
+                "time_sec": 15.738253355026245
+            }
+        ],
+        "test_metrics": {
+            "test_accuracy": 0.8320889996650893,
+            "test_f1_macro": 0.788105864062401,
+            "test_precision_macro": 0.7923988857204106,
+            "test_recall_macro": 0.8042468659536051
+        },
+        "per_class_f1": {
+            "water": 0.9931594875834335,
+            "vegetation": 0.7668694388437965,
+            "built_up": 0.9115999467469559,
+            "bare_land": 0.4807945830754183
+        },
+        "classification_report": {
+            "water": {
+                "precision": 0.9917204835237622,
+                "recall": 0.9946026737523873,
+                "f1-score": 0.9931594875834335,
+                "support": 12043.0
+            },
+            "vegetation": {
+                "precision": 0.8715936541098126,
+                "recall": 0.6846115977108161,
+                "f1-score": 0.7668694388437965,
+                "support": 195004.0
+            },
+            "built_up": {
+                "precision": 0.9187728364309454,
+                "recall": 0.9045381874347962,
+                "f1-score": 0.9115999467469559,
+                "support": 590456.0
+            },
+            "bare_land": {
+                "precision": 0.3875085688171224,
+                "recall": 0.6332350049164208,
+                "f1-score": 0.4807945830754183,
+                "support": 80343.0
+            },
+            "accuracy": 0.8320889996650893,
+            "macro avg": {
+                "precision": 0.7923988857204106,
+                "recall": 0.8042468659536051,
+                "f1-score": 0.788105864062401,
+                "support": 877846.0
+            },
+            "weighted avg": {
+                "precision": 0.8606704063824987,
+                "recall": 0.8320889996650893,
+                "f1-score": 0.8411399779753077,
+                "support": 877846.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                11978,
+                0,
+                55,
+                10
+            ],
+            [
+                25,
+                133502,
+                23135,
+                38342
+            ],
+            [
+                63,
+                14241,
+                534090,
+                42062
+            ],
+            [
+                12,
+                5427,
+                24028,
+                50876
+            ]
+        ],
+        "total_time_sec": 92.11376643180847
+    },
+    "E_No_WaterUrban": {
+        "n_features": 26,
+        "features": [
+            "B2",
+            "B3",
+            "B4",
+            "B8",
+            "B11",
+            "B12",
+            "NDVI",
+            "NDWI",
+            "NDBI",
+            "Water_Mask",
+            "BAEI",
+            "DBSI",
+            "BSI",
+            "MNDBaI",
+            "NDBI_NDVI_ratio",
+            "DEM_elevation",
+            "B5",
+            "B6",
+            "B7",
+            "B8A",
+            "EVI",
+            "MSAVI",
+            "NDRE",
+            "NDVI_std",
+            "B11_std",
+            "B8A_std"
+        ],
+        "cv_mean_f1_macro": 0.734560130303704,
+        "cv_std_f1_macro": 0.03492803290374889,
+        "fold_details": [
+            {
+                "fold": 1,
+                "f1_macro": 0.7269683911870196,
+                "n_train_used": 96288,
+                "n_val_used": 839049,
+                "time_sec": 15.549013137817383
+            },
+            {
+                "fold": 2,
+                "f1_macro": 0.7717749848071224,
+                "n_train_used": 95607,
+                "n_val_used": 765815,
+                "time_sec": 14.973199605941772
+            },
+            {
+                "fold": 3,
+                "f1_macro": 0.685544911594279,
+                "n_train_used": 96376,
+                "n_val_used": 965481,
+                "time_sec": 16.340187311172485
+            },
+            {
+                "fold": 4,
+                "f1_macro": 0.712110116783377,
+                "n_train_used": 96035,
+                "n_val_used": 736294,
+                "time_sec": 15.02425765991211
+            },
+            {
+                "fold": 5,
+                "f1_macro": 0.7764022471467223,
+                "n_train_used": 95503,
+                "n_val_used": 892214,
+                "time_sec": 15.927780628204346
+            }
+        ],
+        "test_metrics": {
+            "test_accuracy": 0.8324523891434261,
+            "test_f1_macro": 0.7888090917054339,
+            "test_precision_macro": 0.792668597360288,
+            "test_recall_macro": 0.8046247957110757
+        },
+        "per_class_f1": {
+            "water": 0.9945613816581559,
+            "vegetation": 0.7649697812973285,
+            "built_up": 0.9118814230193504,
+            "bare_land": 0.4838237808469006
+        },
+        "classification_report": {
+            "water": {
+                "precision": 0.9945200929923613,
+                "recall": 0.9946026737523873,
+                "f1-score": 0.9945613816581559,
+                "support": 12043.0
+            },
+            "vegetation": {
+                "precision": 0.8659217152894356,
+                "recall": 0.6850987672047752,
+                "f1-score": 0.7649697812973285,
+                "support": 195004.0
+            },
+            "built_up": {
+                "precision": 0.9190581208520126,
+                "recall": 0.904815938867587,
+                "f1-score": 0.9118814230193504,
+                "support": 590456.0
+            },
+            "bare_land": {
+                "precision": 0.3911744603073426,
+                "recall": 0.6339818030195536,
+                "f1-score": 0.4838237808469006,
+                "support": 80343.0
+            },
+            "accuracy": 0.8324523891434261,
+            "macro avg": {
+                "precision": 0.792668597360288,
+                "recall": 0.8046247957110757,
+                "f1-score": 0.7888090917054339,
+                "support": 877846.0
+            },
+            "weighted avg": {
+                "precision": 0.8599762545121546,
+                "recall": 0.8324523891434261,
+                "f1-score": 0.8412037891456012,
+                "support": 877846.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                11978,
+                0,
+                59,
+                6
+            ],
+            [
+                18,
+                133597,
+                22646,
+                38743
+            ],
+            [
+                41,
+                15633,
+                534254,
+                40528
+            ],
+            [
+                7,
+                5053,
+                24347,
+                50936
+            ]
+        ],
+        "total_time_sec": 92.99031496047974
+    },
+    "F_Top10": {
+        "n_features": 10,
+        "features": [
+            "NDWI",
+            "AWEI",
+            "NDVI_std",
+            "B11_std",
+            "MNDBaI",
+            "B12",
+            "NDVI",
+            "NDRE",
+            "EVI",
+            "B2"
+        ],
+        "cv_mean_f1_macro": 0.7113530980879004,
+        "cv_std_f1_macro": 0.05171737157714471,
+        "fold_details": [
+            {
+                "fold": 1,
+                "f1_macro": 0.713673493044491,
+                "n_train_used": 96288,
+                "n_val_used": 839049,
+                "time_sec": 13.105635166168213
+            },
+            {
+                "fold": 2,
+                "f1_macro": 0.7806389903200099,
+                "n_train_used": 95607,
+                "n_val_used": 765815,
+                "time_sec": 12.60244107246399
+            },
+            {
+                "fold": 3,
+                "f1_macro": 0.6571809696504064,
+                "n_train_used": 96376,
+                "n_val_used": 965481,
+                "time_sec": 13.94629979133606
+            },
+            {
+                "fold": 4,
+                "f1_macro": 0.6502866200817554,
+                "n_train_used": 96035,
+                "n_val_used": 736294,
+                "time_sec": 12.637974500656128
+            },
+            {
+                "fold": 5,
+                "f1_macro": 0.7549854173428389,
+                "n_train_used": 95503,
+                "n_val_used": 892214,
+                "time_sec": 13.466967582702637
+            }
+        ],
+        "test_metrics": {
+            "test_accuracy": 0.7904655258439407,
+            "test_f1_macro": 0.767000109762391,
+            "test_precision_macro": 0.7703643277075816,
+            "test_recall_macro": 0.8156817732604429
+        },
+        "per_class_f1": {
+            "water": 0.9926281785803032,
+            "vegetation": 0.7217731703631475,
+            "built_up": 0.8862188242854867,
+            "bare_land": 0.4673802658206267
+        },
+        "classification_report": {
+            "water": {
+                "precision": 0.9901677270098322,
+                "recall": 0.9951008884829361,
+                "f1-score": 0.9926281785803032,
+                "support": 12043.0
+            },
+            "vegetation": {
+                "precision": 0.8127716955083957,
+                "recall": 0.6490995056511661,
+                "f1-score": 0.7217731703631475,
+                "support": 195004.0
+            },
+            "built_up": {
+                "precision": 0.945729956103699,
+                "recall": 0.8337539122305473,
+                "f1-score": 0.8862188242854867,
+                "support": 590456.0
+            },
+            "bare_land": {
+                "precision": 0.33278793220839953,
+                "recall": 0.7847727866771218,
+                "f1-score": 0.4673802658206267,
+                "support": 80343.0
+            },
+            "accuracy": 0.7904655258439407,
+            "macro avg": {
+                "precision": 0.7703643277075816,
+                "recall": 0.8156817732604429,
+                "f1-score": 0.767000109762391,
+                "support": 877846.0
+            },
+            "weighted avg": {
+                "precision": 0.8607061255002402,
+                "recall": 0.7904655258439407,
+                "f1-score": 0.8128154952887815,
+                "support": 877846.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                11984,
+                1,
+                42,
+                16
+            ],
+            [
+                31,
+                126577,
+                14017,
+                54379
+            ],
+            [
+                78,
+                26066,
+                492295,
+                72017
+            ],
+            [
+                10,
+                3091,
+                14191,
+                63051
+            ]
+        ],
+        "total_time_sec": 78.51371264457703
+    }
+}

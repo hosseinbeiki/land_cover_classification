@@ -1,0 +1,5 @@
+class_id,class_name,pixel_count,area_km2,percentage
+0,water,17209,1.7209,0.2731
+1,vegetation,1110798,111.0798,17.6247
+2,built_up,4734530,473.453,75.1215
+3,bare_land,439963,43.9963,6.9808

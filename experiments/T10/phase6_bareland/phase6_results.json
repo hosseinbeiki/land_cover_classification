@@ -1,0 +1,356 @@
+{
+    "F28_Tex9": {
+        "n_features": 28,
+        "features": [
+            "B2",
+            "B3",
+            "B4",
+            "B8",
+            "B11",
+            "B12",
+            "NDVI",
+            "NDWI",
+            "NDBI",
+            "Water_Mask",
+            "BAEI",
+            "DBSI",
+            "BSI",
+            "MNDBaI",
+            "NDBI_NDVI_ratio",
+            "DEM_elevation",
+            "B5",
+            "B6",
+            "B7",
+            "B8A",
+            "EVI",
+            "MSAVI",
+            "NDRE",
+            "NDVI_std",
+            "B11_std",
+            "B8A_std",
+            "Slope",
+            "Topographic_Texture"
+        ],
+        "cv_mean_f1_macro": 0.7468713567545282,
+        "cv_std_f1_macro": 0.02953648428736798,
+        "fold_details": [
+            {
+                "fold": 1,
+                "f1_macro": 0.7360495827779301,
+                "time_sec": 18.25026798248291
+            },
+            {
+                "fold": 2,
+                "f1_macro": 0.7836439014218011,
+                "time_sec": 15.885376214981079
+            },
+            {
+                "fold": 3,
+                "f1_macro": 0.7115216413334541,
+                "time_sec": 17.15744400024414
+            },
+            {
+                "fold": 4,
+                "f1_macro": 0.7232961387977361,
+                "time_sec": 15.840404987335205
+            },
+            {
+                "fold": 5,
+                "f1_macro": 0.7798455194417193,
+                "time_sec": 16.677656412124634
+            }
+        ],
+        "test_metrics": {
+            "test_accuracy": 0.8403535472053185,
+            "test_f1_macro": 0.7979503461926918,
+            "test_precision_macro": 0.8004955059217157,
+            "test_recall_macro": 0.8135101241113436
+        },
+        "per_class_f1": {
+            "water": 0.994353097492111,
+            "vegetation": 0.7758946780754025,
+            "built_up": 0.9153601169632496,
+            "bare_land": 0.5061934922400039
+        },
+        "per_class_precision": {
+            "water": 0.9944356780998256,
+            "vegetation": 0.8726677430929315,
+            "built_up": 0.9210178895354619,
+            "bare_land": 0.41386071295864396
+        },
+        "per_class_recall": {
+            "water": 0.9942705305986881,
+            "vegetation": 0.6984420832393182,
+            "built_up": 0.9097714308940886,
+            "bare_land": 0.6515564517132794
+        },
+        "total_time_sec": 99.91520047187805,
+        "completed": true
+    },
+    "F28_Tex15": {
+        "n_features": 28,
+        "features": [
+            "B2",
+            "B3",
+            "B4",
+            "B8",
+            "B11",
+            "B12",
+            "NDVI",
+            "NDWI",
+            "NDBI",
+            "Water_Mask",
+            "BAEI",
+            "DBSI",
+            "BSI",
+            "MNDBaI",
+            "NDBI_NDVI_ratio",
+            "DEM_elevation",
+            "B5",
+            "B6",
+            "B7",
+            "B8A",
+            "EVI",
+            "MSAVI",
+            "NDRE",
+            "NDVI_std",
+            "B11_std",
+            "B8A_std",
+            "Slope",
+            "Topo_Tex_15"
+        ],
+        "cv_mean_f1_macro": 0.7478656796537585,
+        "cv_std_f1_macro": 0.030589547799072712,
+        "fold_details": [
+            {
+                "fold": 1,
+                "f1_macro": 0.7371844035277891,
+                "time_sec": 16.22913360595703
+            },
+            {
+                "fold": 2,
+                "f1_macro": 0.7846121584776748,
+                "time_sec": 15.797317743301392
+            },
+            {
+                "fold": 3,
+                "f1_macro": 0.7069998290350906,
+                "time_sec": 17.30277991294861
+            },
+            {
+                "fold": 4,
+                "f1_macro": 0.728482972877296,
+                "time_sec": 15.872782230377197
+            },
+            {
+                "fold": 5,
+                "f1_macro": 0.7820490343509416,
+                "time_sec": 16.684536933898926
+            }
+        ],
+        "test_metrics": {
+            "test_accuracy": 0.844314378603992,
+            "test_f1_macro": 0.8001007578365066,
+            "test_precision_macro": 0.8016709899770047,
+            "test_recall_macro": 0.8118634065304418
+        },
+        "per_class_f1": {
+            "water": 0.9928695796368461,
+            "vegetation": 0.7821826305753325,
+            "built_up": 0.9162443006025077,
+            "bare_land": 0.50910652053134
+        },
+        "per_class_precision": {
+            "water": 0.9913900157297789,
+            "vegetation": 0.8692258501354198,
+            "built_up": 0.917676379846963,
+            "bare_land": 0.4283917141958571
+        },
+        "per_class_recall": {
+            "water": 0.9943535663871128,
+            "vegetation": 0.7109854156837808,
+            "built_up": 0.914816684054358,
+            "bare_land": 0.6272979599965149
+        },
+        "total_time_sec": 98.03913426399231,
+        "completed": true
+    },
+    "F28_Tex21": {
+        "n_features": 28,
+        "features": [
+            "B2",
+            "B3",
+            "B4",
+            "B8",
+            "B11",
+            "B12",
+            "NDVI",
+            "NDWI",
+            "NDBI",
+            "Water_Mask",
+            "BAEI",
+            "DBSI",
+            "BSI",
+            "MNDBaI",
+            "NDBI_NDVI_ratio",
+            "DEM_elevation",
+            "B5",
+            "B6",
+            "B7",
+            "B8A",
+            "EVI",
+            "MSAVI",
+            "NDRE",
+            "NDVI_std",
+            "B11_std",
+            "B8A_std",
+            "Slope",
+            "Topo_Tex_21"
+        ],
+        "cv_mean_f1_macro": 0.7512367839710259,
+        "cv_std_f1_macro": 0.02791261147880997,
+        "fold_details": [
+            {
+                "fold": 1,
+                "f1_macro": 0.7350504876213487,
+                "time_sec": 16.228189706802368
+            },
+            {
+                "fold": 2,
+                "f1_macro": 0.7865965301352623,
+                "time_sec": 16.019386291503906
+            },
+            {
+                "fold": 3,
+                "f1_macro": 0.7171259228158102,
+                "time_sec": 16.966225147247314
+            },
+            {
+                "fold": 4,
+                "f1_macro": 0.7351667175622314,
+                "time_sec": 15.63999056816101
+            },
+            {
+                "fold": 5,
+                "f1_macro": 0.7822442617204769,
+                "time_sec": 16.29676127433777
+            }
+        ],
+        "test_metrics": {
+            "test_accuracy": 0.8490931211169157,
+            "test_f1_macro": 0.803917126754587,
+            "test_precision_macro": 0.8046374049546907,
+            "test_recall_macro": 0.8143189622214326
+        },
+        "per_class_f1": {
+            "water": 0.990326581231914,
+            "vegetation": 0.7854132955771306,
+            "built_up": 0.9188930482775649,
+            "bare_land": 0.5210355819317387
+        },
+        "per_class_precision": {
+            "water": 0.9860870996953981,
+            "vegetation": 0.8684612708431699,
+            "built_up": 0.9175840970846569,
+            "bare_land": 0.44641715219553785
+        },
+        "per_class_recall": {
+            "water": 0.9946026737523873,
+            "vegetation": 0.7168622182109085,
+            "built_up": 0.920205739293021,
+            "bare_land": 0.6256052176294139
+        },
+        "total_time_sec": 96.98910093307495,
+        "completed": true
+    },
+    "F30_Multi": {
+        "n_features": 30,
+        "features": [
+            "B2",
+            "B3",
+            "B4",
+            "B8",
+            "B11",
+            "B12",
+            "NDVI",
+            "NDWI",
+            "NDBI",
+            "Water_Mask",
+            "BAEI",
+            "DBSI",
+            "BSI",
+            "MNDBaI",
+            "NDBI_NDVI_ratio",
+            "DEM_elevation",
+            "B5",
+            "B6",
+            "B7",
+            "B8A",
+            "EVI",
+            "MSAVI",
+            "NDRE",
+            "NDVI_std",
+            "B11_std",
+            "B8A_std",
+            "Slope",
+            "Topographic_Texture",
+            "Topo_Tex_15",
+            "Topo_Tex_21"
+        ],
+        "cv_mean_f1_macro": 0.7462880790119089,
+        "cv_std_f1_macro": 0.03163278375936421,
+        "fold_details": [
+            {
+                "fold": 1,
+                "f1_macro": 0.7353038943641146,
+                "time_sec": 16.58797860145569
+            },
+            {
+                "fold": 2,
+                "f1_macro": 0.7842302403533212,
+                "time_sec": 15.705321788787842
+            },
+            {
+                "fold": 3,
+                "f1_macro": 0.706704445494852,
+                "time_sec": 17.16486358642578
+            },
+            {
+                "fold": 4,
+                "f1_macro": 0.722631444009391,
+                "time_sec": 15.83912467956543
+            },
+            {
+                "fold": 5,
+                "f1_macro": 0.7825703708378652,
+                "time_sec": 16.54309391975403
+            }
+        ],
+        "test_metrics": {
+            "test_accuracy": 0.8492412108729778,
+            "test_f1_macro": 0.8037096635409375,
+            "test_precision_macro": 0.8043600239632039,
+            "test_recall_macro": 0.8141885256121074
+        },
+        "per_class_f1": {
+            "water": 0.9908272043632758,
+            "vegetation": 0.7861358050698687,
+            "built_up": 0.91934293019035,
+            "bare_land": 0.5185327145402561
+        },
+        "per_class_precision": {
+            "water": 0.9861008306604162,
+            "vegetation": 0.8690916091689904,
+            "built_up": 0.9181866558548514,
+            "bare_land": 0.44406100016855776
+        },
+        "per_class_recall": {
+            "water": 0.995599103213485,
+            "vegetation": 0.7176365613013066,
+            "built_up": 0.9205021203950845,
+            "bare_land": 0.6230163175385535
+        },
+        "total_time_sec": 97.91847825050354,
+        "completed": true
+    }
+}

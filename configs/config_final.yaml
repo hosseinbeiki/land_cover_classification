@@ -1,0 +1,143 @@
+# ==============================================================
+# Tehran Land-Cover Classification — Final Configuration (T10 Phase 8)
+# ==============================================================
+# This configuration reflects the FINAL model selected in T10.
+# It supersedes configs/config.yaml for downstream tasks (T11+).
+#
+# Do NOT modify configs/config.yaml: it is retained for reproducibility
+# of T09 and earlier phases.
+# ==============================================================
+
+project:
+  name: "Tehran_LandCover"
+  version: "2.0.0-final"
+  random_seed: 42
+  description: "Machine Learning-Based Land Cover Classification of Tehran (Final)"
+
+paths:
+  data_raw: "data/raw"
+  data_interim: "data/interim"
+  data_processed: "data/processed"
+  results: "results"
+  experiments: "experiments"
+  figures: "results/figures"
+  study_area: "data/raw/study_area/tehran_boundary.gpkg"
+  metadata: "data/processed/reference_metadata.csv"
+  checksums: "checksums.txt"
+
+target:
+  name: "land_cover"
+  classes: ["water", "vegetation", "built_up", "bare_land"]
+  class_ids:
+    water: 0
+    vegetation: 1
+    built_up: 2
+    bare_land: 3
+
+# --------------------------------------------------------------
+# FINAL Feature Stack — 28 features (v3.0-final)
+# --------------------------------------------------------------
+# Changes from T03 v1.2:
+#   - Removed: MNDWI, AWEI, IBI (Phase 3 + Phase 6B confirmed redundant)
+#   - Added: Slope, Topo_Tex_21 (Phase 5 + Phase 6)
+# --------------------------------------------------------------
+features:
+  features_count: 28
+  path: "data/processed/class_table_29feat.csv"
+  auxiliary_paths:
+    slope_texture: "data/processed/slope_texture_features.csv"
+    multi_scale_texture: "data/processed/multi_scale_texture.csv"
+
+  spectral_bands: ["B2", "B3", "B4", "B8", "B11", "B12"]
+  indices: ["NDVI", "NDWI", "NDBI"]
+  water_mask: ["Water_Mask"]
+  specialized_indices: ["BAEI", "DBSI", "BSI", "MNDBaI", "NDBI_NDVI_ratio"]
+  dem_features:
+    enabled: true
+    elevation: ["DEM_elevation"]
+  red_edge_bands: ["B5", "B6", "B7", "B8A"]
+  advanced_vegetation_indices: ["EVI", "MSAVI", "NDRE"]
+  vegetation_texture: ["NDVI_std", "B11_std", "B8A_std"]
+  slope: ["Slope"]
+  topographic_texture: ["Topo_Tex_21"]
+
+  # Full ordered feature list (28 features)
+  feature_names:
+    - "B2"
+    - "B3"
+    - "B4"
+    - "B8"
+    - "B11"
+    - "B12"
+    - "NDVI"
+    - "NDWI"
+    - "NDBI"
+    - "Water_Mask"
+    - "BAEI"
+    - "DBSI"
+    - "BSI"
+    - "MNDBaI"
+    - "NDBI_NDVI_ratio"
+    - "DEM_elevation"
+    - "B5"
+    - "B6"
+    - "B7"
+    - "B8A"
+    - "EVI"
+    - "MSAVI"
+    - "NDRE"
+    - "NDVI_std"
+    - "B11_std"
+    - "B8A_std"
+    - "Slope"
+    - "Topo_Tex_21"
+
+# --------------------------------------------------------------
+# Spatial Cross-Validation
+# --------------------------------------------------------------
+spatial_cv:
+  strategy: "nested_stratified_group_kfold"
+  n_splits: 5
+  groups: "spatial_block_id"
+  target: "land_cover"
+  unit: "sample_pixel_record"
+  block_size: 2000
+  min_development_blocks: 7
+  test_target_ratio: 0.20
+  test_area_tolerance: 0.01
+
+# --------------------------------------------------------------
+# Final Model
+# --------------------------------------------------------------
+model:
+  type: "xgboost"
+  selected_seed: 42
+  hyperparameters:
+    max_depth: 4
+    learning_rate: 0.1
+    n_estimators: 200
+    subsample: 0.8
+    colsample_bytree: 0.8
+    tree_method: "hist"
+    eval_metric: "mlogloss"
+
+# --------------------------------------------------------------
+# Sampling
+# --------------------------------------------------------------
+sampling:
+  method: "stratified_per_class"
+  total_cap: 100000
+  class_caps:
+    water: 5000
+    bare_land: 15000
+    vegetation: 30000
+    built_up: 50000
+
+# --------------------------------------------------------------
+# Final Performance (from Phase 7, seed=42)
+# --------------------------------------------------------------
+final_performance:
+  test_f1_macro: 0.8039
+  test_accuracy: 0.8491
+  bare_land_f1: 0.5210
+  seed_sensitivity_std: 0.0015

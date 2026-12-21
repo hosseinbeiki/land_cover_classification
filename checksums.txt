@@ -1,0 +1,29 @@
+# SHA-256 Checksums — Tehran Land-Cover Classification
+# NOTE: The raw data files listed below are NOT included in this repository 
+# due to GitHub size limits (total 2.65 GB). They can be downloaded 
+# from the official sources (Copernicus, ESA WorldCover, Geofabrik) 
+# and verified using the SHA-256 hashes below.
+#==============================================================================
+# Generated for T02 v1.1 Section 14 (Metadata and Provenance)
+# Total files: 14
+# Total size:  2.65 GB
+#==============================================================================
+#
+# Format: <sha256>  <relative_path>
+#
+#==============================================================================
+
+73beea9bc1c11d42abe07e1952f39f6861380473fa35fa6c90478819bb21b8ba  data/interim/reclass_worldcover_tehran_pure.tif
+60a68e95dd9142033295f28da1eb96dfc833601ffe1b41f08142392b9fb375e5  data/interim/reference_polygons.gpkg
+56c8594d126d3332351376b166e1d3fc30bbae4f3194ee870e212d53d2204751  data/interim/valid_reference_pixels.csv
+c60a48ca10637a72061c2b31e4ae9d088b756cc041eb0db55545c5733c00a1d3  data/processed/qa_audit_sample.csv
+1b8d16f2ee6c8d1f733f5d6a9b44e04aeb4466eda902f340acfec816dbff33f6  data/processed/reference_metadata.csv
+57fe88b26b09327c8cbebba210a557046f03b14e1523d1f7aed12626348914cc  data/processed/removed_pixels.csv
+c4d381f15ed6b956bfbb3a7647b7f723264f109d2f18e56701f7c40ef49755dc  data/raw/dem/Copernicus_DSM_10_N35_00_E051_00_DEM.tif
+844bc26c26cdb603a739f807efd1b9e5690538f94e8fa425585c010d54fc28fa  data/raw/osm/iran-latest-free.gpkg
+2b1eef4b1ffae0f1052996453976139c1707276e729569c78582899391ea38f2  data/raw/sentinel2/S2A_MSIL2A_20250702T072321_N0511_R006_T39SWV_20250702T104818.SAFE.zip
+214a101922d61060aaae17be5644a5a615ce6c7c9c8f6a98d8726e566ec9a28c  data/raw/study_area/tehran_boundary.gpkg
+c6bdc0a8d69da82ed623619cc83dfb355ae9c1b4b6fbba4bec8ae4167f2b926b  data/raw/worldcover/ESA_WorldCover_10m_2021_v200_N33E048_InputQuality.tif
+700a2fd7e2a65f402a15c67c59c527c61875001c887a0f123316f62879bd5803  data/raw/worldcover/ESA_WorldCover_10m_2021_v200_N33E048_Map.tif
+3630f6b5d51d31f9afba5e02aaaf24162048158f2de034be39b7bf71059036c2  data/raw/worldcover/ESA_WorldCover_10m_2021_v200_N33E051_InputQuality.tif
+a1fe5b20c9a606e40bf9c83bde889d4468297cca3a909bd404f0bd78056a77dc  data/raw/worldcover/ESA_WorldCover_10m_2021_v200_N33E051_Map.tif

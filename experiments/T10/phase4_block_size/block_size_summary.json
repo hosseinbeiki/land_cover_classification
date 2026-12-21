@@ -1,0 +1,42 @@
+{
+    "block_sizes_tested": [
+        1000,
+        2000,
+        3000,
+        5000
+    ],
+    "results_by_size": {
+        "1000m": {
+            "completed": true,
+            "n_test_blocks": 145,
+            "n_dev_blocks": 558,
+            "cv_mean_f1": 0.7685557418487873,
+            "test_f1": 0.7834202470561272,
+            "bare_land_f1": 0.46364390378766934
+        },
+        "2000m": {
+            "completed": true,
+            "n_test_blocks": 40,
+            "n_dev_blocks": 152,
+            "cv_mean_f1": 0.734560130303704,
+            "test_f1": 0.7888090917054339,
+            "bare_land_f1": 0.4838237808469006
+        },
+        "3000m": {
+            "completed": true,
+            "n_test_blocks": 19,
+            "n_dev_blocks": 71,
+            "cv_mean_f1": 0.7582147166022342,
+            "test_f1": 0.7858232588045134,
+            "bare_land_f1": 0.4944942490249987
+        },
+        "5000m": {
+            "completed": true,
+            "n_test_blocks": 8,
+            "n_dev_blocks": 29,
+            "cv_mean_f1": 0.7042886549665845,
+            "test_f1": 0.7762474233518675,
+            "bare_land_f1": 0.4599222194613149
+        }
+    }
+}

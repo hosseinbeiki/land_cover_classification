@@ -1,0 +1,121 @@
+# ==============================================================
+# Tehran Land-Cover Classification — Baseline Configuration
+# ==============================================================
+# This configuration reflects the 29-feature baseline used in T09.
+# It is retained for reproducibility of earlier phases.
+# ==============================================================
+
+project:
+  name: "Tehran_LandCover"
+  version: "1.1.0"
+  random_seed: 42
+  description: "Machine Learning-Based Land Cover Classification of Tehran (Baseline)"
+
+paths:
+  data_raw: "data/raw"
+  data_interim: "data/interim"
+  data_processed: "data/processed"
+  results: "results"
+  experiments: "experiments"
+  figures: "results/figures"
+  study_area: "data/raw/study_area/tehran_boundary.gpkg"
+  metadata: "data/processed/reference_metadata.csv"
+  checksums: "checksums.txt"
+
+target:
+  name: "land_cover"
+  classes: ["water", "vegetation", "built_up", "bare_land"]
+  class_ids:
+    water: 1
+    vegetation: 2
+    built_up: 3
+    bare_land: 4
+
+features:
+  features_count: 29
+  path: "data/processed/class_table_29feat.csv"
+
+  spectral_bands: ["B2", "B3", "B4", "B8", "B11", "B12"]
+  indices: ["NDVI", "NDWI", "NDBI"]
+  water_mask: ["Water_Mask"]
+  specialized_indices: ["BAEI", "DBSI", "BSI", "MNDBaI", "NDBI_NDVI_ratio"]
+  dem_features:
+    enabled: true
+    elevation: true
+    slope: false
+    topographic_texture: false
+    derivation_grid: "native_30m"
+    resampling: "bilinear"
+  red_edge_bands: ["B5", "B6", "B7", "B8A"]
+  advanced_vegetation_indices: ["EVI", "MSAVI", "NDRE"]
+  water_urban_indices: ["MNDWI", "AWEI", "IBI"]
+  texture_features: ["NDVI_std", "B11_std", "B8A_std"]
+
+  feature_names:
+    - "B2"
+    - "B3"
+    - "B4"
+    - "B8"
+    - "B11"
+    - "B12"
+    - "NDVI"
+    - "NDWI"
+    - "NDBI"
+    - "Water_Mask"
+    - "BAEI"
+    - "DBSI"
+    - "BSI"
+    - "MNDBaI"
+    - "NDBI_NDVI_ratio"
+    - "DEM_elevation"
+    - "B5"
+    - "B6"
+    - "B7"
+    - "B8A"
+    - "EVI"
+    - "MSAVI"
+    - "NDRE"
+    - "MNDWI"
+    - "AWEI"
+    - "IBI"
+    - "NDVI_std"
+    - "B11_std"
+    - "B8A_std"
+
+spatial_cv:
+  cv_buffer_m: 500   # drop training samples within this distance (m) of each outer validation fold; 0 = off
+  strategy: "nested_stratified_group_kfold"
+  n_splits: 5
+  groups: "spatial_block_id"
+  target: "land_cover"
+  unit: "sample_pixel_record"
+  block_size: null
+  block_size_candidates: [500, 1000, 2000, 3000, 5000]
+  block_size_method: "variogram_ndvi_spherical"
+  min_development_blocks: 7
+  test_target_ratio: 0.20
+  test_area_tolerance: 0.01
+
+experiment:
+  naming: "{date}_{model}_{features}_seed{seed}"
+  save_metadata: true
+  save_metrics: true
+  log_level: "INFO"
+  metadata_required_fields:
+    - "protocol_version"
+    - "feature_stack_version"
+    - "spatial_block_config"
+    - "test_block_ids"
+    - "hyperparameters"
+    - "random_seed"
+
+models:
+  baseline:
+    - "random_forest"
+    - "svm"
+    - "xgboost"
+  primary_metric: "f1_macro"
+  secondary_metrics:
+    - "accuracy"
+    - "precision_macro"
+    - "recall_macro"

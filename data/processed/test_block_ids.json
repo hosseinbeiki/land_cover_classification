@@ -1,0 +1,90 @@
+{
+    "variogram_fitted": false,
+    "variogram_estimator": null,
+    "variogram_range": 1500.0,
+    "variogram_fit_details": {
+        "matheron": {
+            "nugget": 0.008196164098771944,
+            "sill": 0.009842164815766528,
+            "range": 54890.39956207471
+        },
+        "cressie_hawkins": {
+            "nugget": 0.0048570618026053895,
+            "sill": 0.007359178329513511,
+            "range": 54889.00442304356
+        },
+        "dowd": {
+            "nugget": 0.006824064478231971,
+            "sill": 0.012549433425254311,
+            "range": 54886.61269519268
+        }
+    },
+    "detrending": {
+        "degree": 2,
+        "variance_before": 0.009460163646107182,
+        "variance_after": 0.008718816772000558,
+        "trend_explained_pct": 7.836512156020525
+    },
+    "block_size": 2000,
+    "total_area_km2": 807.9999999999991,
+    "test_area_km2": 159.99999999999977,
+    "test_area_ratio": 0.19801980198019797,
+    "n_test_blocks": 40,
+    "n_buffer_blocks": 10,
+    "n_dev_blocks": 152,
+    "n_total_blocks": 202,
+    "test_block_ids": [
+        9,
+        10,
+        23,
+        24,
+        25,
+        37,
+        38,
+        39,
+        40,
+        52,
+        53,
+        54,
+        55,
+        56,
+        67,
+        68,
+        69,
+        70,
+        71,
+        81,
+        82,
+        83,
+        84,
+        85,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        124,
+        125
+    ],
+    "buffer_block_ids": [
+        128,
+        129,
+        130,
+        131,
+        138,
+        139,
+        140,
+        141,
+        126,
+        127
+    ]
+}

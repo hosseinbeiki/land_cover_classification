@@ -1,0 +1,10 @@
+input rows: 5,363,485
+dropped for NaN features: 0
+dropped duplicate 10 m cells: 0
+output rows: 5,363,485; feature columns: 29
+class counts:
+class_name
+built_up      4421806
+vegetation     771175
+bare_land      155497
+water           15007
