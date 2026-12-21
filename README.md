@@ -20,7 +20,7 @@ This repository contains the complete, reproducible pipeline for the land-cover 
 - **Investigation:** Ali Ghpbakhlou
 - **Resources:** Arash Esfandiari
 - **Data Curation:** Mohammad Mehdi Panahi
-- **Visualization:** Reyhaneh Khodashenas
+- **Visualization:** Reyhane Khodashenas
 
 ## ðŸ—‚ï¸ Repository Structure
 
